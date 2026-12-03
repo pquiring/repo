@@ -14,7 +14,7 @@ Fedora 43          7.x    25  102.1 102.1 2026-12-02  eol
 Fedora 44          8.x    25  114.0 114.0 2027-06-02  eol
 Fedora 45          9.x    25  124.0 124.0 2027-12-08  active slow
 CentOS 10          7.x    25  124.0 124.0 2030-01-01  active slow
-Arch               8.x    25  114.0   n/a        n/a  active slow
+Arch               8.x    25  124.0   n/a        n/a  active slow
 
 freq/fast = updates every release
 freq/slow = updates every ~10 releases
